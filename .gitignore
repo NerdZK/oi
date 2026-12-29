@@ -1,0 +1,15 @@
+# Segredos — nunca comitar
+config.json
+.env
+
+# Dados de moderação (casos, strikes, warns)
+data/
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
